@@ -13,7 +13,7 @@
 **Thadius Hukari:** Web Designer - thadiushukari@yahoo.com   
 
 ### Timeline
-- [[Client Interview]]
+- Client Interview
 - Project Proposal
 - Project Schedule
 - Development Staging Server
