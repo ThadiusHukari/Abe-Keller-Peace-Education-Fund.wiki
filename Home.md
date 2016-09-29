@@ -1,3 +1,5 @@
+
+***
 # Abe Keller Peace Eduction Fund  
 ## Client Staging Area
 ### Client
@@ -12,13 +14,36 @@
 **Russ Schneider:** Web Developer - rschneider77@gmail.com   
 **Thadius Hukari:** Web Designer - thadiushukari@yahoo.com   
 
-### Timeline
-- Client Interview
+***
+
+### Timeline   
+**9/30/16**
+- Client Interview   
+
+
+**10/07/16**
 - Project Proposal
 - Project Schedule
+
+   
+**10/13/16**
 - Development Staging Server
-- Information Architecture
-- Wireframes
-- Visual Design
-- Design Specifications
+- Information Architecture   
+
+
+**10/28/16**
+- Wireframes   
+
+
+**11/04/16**
+- Visual Design   
+
+
+**11/18/16**
+- Design Specifications   
+
+
+**12/16/16**
 - Final Website and Hand-Off
+
+
