@@ -12,13 +12,15 @@
 ### Student Team
 **Alycia Cahill:** Web Designer / Project Manager - alycia.cahill@gmail.com   
 **Russ Schneider:** Web Developer - rschneider77@gmail.com   
-**Thadius Hukari:** Web Designer - thadiushukari@yahoo.com   
+**Thadius Hukari:** Web Designer - thadiushukari@gmail.com   
+**Tatiana Zaccara** Web Designer - tazaccara@gmail.com   
 
 ***
 
 ### Timeline   
 **9/30/16**
-- Client Interview   
+- [Client Interview](https://docs.google.com/document/d/1s0sS0vNUhgVR1dOGweFS53oqbvm4rE4AGUI-rDHqpb8/edit)   
+- [Development Staging Area](http://abefund.russcode.com/)
 
 
 **10/07/16**
