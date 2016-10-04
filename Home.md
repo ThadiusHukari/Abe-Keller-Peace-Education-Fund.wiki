@@ -24,7 +24,7 @@
 
 
 **10/07/16**
-- [https://docs.google.com/document/d/1Dhz9TD2ak0pKRO6C-g5xM31R8YYxILLPYZxSq8IV7IQ/edit?usp=sharing](Project Proposal)
+- [Project Proposal](https://docs.google.com/document/d/1Dhz9TD2ak0pKRO6C-g5xM31R8YYxILLPYZxSq8IV7IQ/edit?usp=sharing)
 - Project Schedule
 
    
