@@ -1,6 +1,6 @@
 
 ***
-# Abe Keller Peace Eduction Fund  
+# Abe Keller Peace Education Fund  
 ## Client Staging Area
 ### Client
 
