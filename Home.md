@@ -17,7 +17,7 @@
 
 ***
 
-### Timeline   
+### Schedule   
 **9/30/16**
 - [Client Interview](https://docs.google.com/document/d/1s0sS0vNUhgVR1dOGweFS53oqbvm4rE4AGUI-rDHqpb8/edit)   
 - [Development Staging Area](http://abefund.russcode.com/)
