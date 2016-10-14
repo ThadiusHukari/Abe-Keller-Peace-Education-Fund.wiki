@@ -29,8 +29,8 @@
 
    
 **10/13/16**
-- Development Staging Server
-- Information Architecture   
+- [Development Staging Server] (www.abekeller.tzaccara.com)
+- [Information Architecture] ()
 
 
 **10/28/16**
