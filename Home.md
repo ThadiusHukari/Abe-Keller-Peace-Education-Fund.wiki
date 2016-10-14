@@ -29,7 +29,7 @@
 
    
 **10/13/16**
-- [Development Staging Area](https://www.abekeller.tzaccara.com)
+- [Development Staging Area](www.abekeller.tzaccara.com)
 - [Information Architecture] ()
 
 
