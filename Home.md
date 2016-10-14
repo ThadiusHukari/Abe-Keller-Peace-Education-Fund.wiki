@@ -30,7 +30,7 @@
    
 **10/13/16**
 - [Development Staging Area](http://www.abekeller.tzaccara.com/)
-- [Information Architecture] ()
+- [Information Architecture] (https://docs.google.com/document/d/1iGKBEMOt0TtGUGcGVbik2YeA7go9tR7RGyj1lVZTVDs/edit?usp=sharing)
 
 
 **10/28/16**
