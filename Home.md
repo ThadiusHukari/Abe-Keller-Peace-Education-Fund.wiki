@@ -37,7 +37,7 @@
 
 
 **11/04/16**
-- Visual Design   
+- [Visual Designs](http://hukares.com/web210/AKPEF-VisualDesign-Final.pdf)   
 
 
 **11/18/16**
