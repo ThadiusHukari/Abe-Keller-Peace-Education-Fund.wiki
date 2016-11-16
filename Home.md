@@ -41,7 +41,7 @@
 
 
 **11/18/16**
-- Design Specifications   
+- [Design Specifications](http://hukares.com/web210/AKPEF-ColorPalette-FontSizing.pdf)   
 
 
 **12/16/16**
